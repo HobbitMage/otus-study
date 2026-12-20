@@ -25,3 +25,20 @@ C4Context
 	Rel(admin,SysBooking,"Использует","Толстый клиент на АРМ")
 	Rel(SysBooking,SysDB,"Читает и пишет в БД","SQL")
 ```
+
+```mermaid
+C4Context
+	title Легенда Отель Калифорния. Управление бронированием
+	
+	Person(person,"Внутренняя персона","Работники")
+	
+	Person_Ext(person_ext,"Внешняя персона","Клиенты, работники контрагентов, акционеры")
+	
+	System(system,"ИС","ИС бронирования номеров")
+	
+	System_Ext(system_ext,"Внешняя система")
+	
+	SystemDb(SysDB,"База данных")
+			
+
+```
