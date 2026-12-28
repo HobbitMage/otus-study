@@ -13,17 +13,16 @@ C4Context
 			System(website,"Веб-сайт","")
 
 			System(api,"API","")
-
-			SystemDb(db001,"База данных","Хранение данных клиентов, номеров, бронирований")
 		}
 	}
-	
+	System_Ext(payment,"Платёжный провайдер","Контрагент")
+
 	Rel(customer,website,"Заходит на сайт","Бронирование номера")
 	Rel(customer_local,admin,"Приехал в отель","Заселение")
 	Rel(agent,api,"Интеграция API","Управление бронированиями")
 	Rel(admin,website,"Использует","Административный раздел сайта")
 	Rel(website,api,"Интеграция API","Управление бронированиями")
-	Rel(api,db001,"Читает и пишет в БД","SQL")
+	Rel(api,payment,"Управление оплатами","HTTPS/RestAPI")
 ```
 ```mermaid
 C4Context
@@ -36,8 +35,5 @@ C4Context
 	System(system,"ИС","ИС бронирования номеров")
 	
 	System_Ext(system_ext,"Внешняя система")
-	
-	SystemDb(SysDB,"База данных")
-			
 
 ```
